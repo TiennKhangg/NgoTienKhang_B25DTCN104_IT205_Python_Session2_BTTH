@@ -40,10 +40,7 @@ if( priority == "Nguy hiểm"):
 else:
     status = "Bình thường"
 
-if(total_price >  500000):
-    noti = "Cao"
-else:
-    noti = "Thấp"
+noti = "Cao" if total_price > 500000 else "Thấp"
 
 print(f"Kết quả")
 print(f"Tên : {name}")
